@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050505" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#A1A1AA" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1200" height="1" fill="url(#line)">
+    <animate attributeName="opacity" values=".45;1;.45" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
