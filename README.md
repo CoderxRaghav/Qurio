@@ -1,7 +1,7 @@
 # AXISSTUDY AI
 
 <p align="center">
-  <img src="./assets/axisstudy-hero.svg" alt="AxisStudy AI animated monochrome banner" width="100%">
+  <img src="./assets/axisstudy-hero.svg" alt="AxisStudy AI colorful animated banner" width="100%">
 </p>
 
 <p align="center">
